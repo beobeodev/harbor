@@ -1,7 +1,7 @@
 ---
 phase: 1
 title: "Community proposal and maintainer alignment"
-status: pending
+status: in-progress
 priority: P1
 effort: "3d"
 dependencies: []
@@ -65,3 +65,10 @@ Get maintainers to accept a scan-policy design proposal in goharbor/community be
 ## Risks
 - The review may stall, as community#267 and #212 did. Mitigation: raise it at the community meeting and ping the area/vulnerability-scan maintainers.
 - The original author of community#267 may object. Mitigation: credit them explicitly and invite them to co-author or review.
+
+## Progress (2026-12-01)
+- [x] Steps 1-5: the proposal is written in `proposals/new/scan-policies.md`, with SVG mockups in `proposals/new/images/scan-policies/` and a Mermaid sequence diagram. Every factual claim was checked against harbor `main` @3cc8b5c16.
+- [x] Committed with DCO sign-off (`2ada8fd`) and pushed to fork branch `beobeodev/community:proposal/scan-policies`.
+- [ ] Step 6: open the PR against goharbor/community, comment on harbor#15652, and request a community-meeting agenda slot. **Waiting for user confirmation** (outward-facing).
+- [ ] Step 7: maintainer review loop. Phases 2-6 stay blocked until approval.
+

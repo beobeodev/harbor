@@ -30,7 +30,7 @@ Proceed with a decision-oriented plan. Maintainer acceptance of the Phase 1 prop
 
 | # | Phase | Status |
 |---|-------|--------|
-| 1 | [Community proposal and maintainer alignment](./phase-01-community-proposal.md) | Pending |
+| 1 | [Community proposal and maintainer alignment](./phase-01-community-proposal.md) | In progress |
 | 2 | [Data model and DB migration](./phase-02-data-model-and-migration.md) | Pending |
 | 3 | [Controller, scheduler and policy enforcement](./phase-03-controller-scheduler-and-enforcement.md) | Pending |
 | 4 | [REST API and RBAC](./phase-04-rest-api-and-rbac.md) | Pending |
