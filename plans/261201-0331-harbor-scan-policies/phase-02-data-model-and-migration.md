@@ -1,7 +1,7 @@
 ---
 phase: 2
 title: "Data model and DB migration"
-status: pending
+status: in-progress
 priority: P1
 effort: "2d"
 dependencies: [1]
@@ -69,3 +69,14 @@ Persist scan policies with a model, DAO, manager and a pure filter matcher in on
 - The migration number may conflict with other in-flight PRs. Mitigation: rebase just before merge and use whatever file the maintainers choose.
 - Downgrade: Harbor ships no down migrations. After a downgrade, `SCAN_POLICY` schedule rows would keep firing an unregistered callback. Document the cleanup SQL (`DELETE FROM schedule WHERE vendor_type='SCAN_POLICY'`) in the proposal and the docs.
 - DB rule: back up before applying the migration on any non-ephemeral DB.
+
+## Progress (2026-12-01)
+- [x] Implemented on `beobeodev/harbor:feat/scan-policy-backend` (commit `4c404ac0e`, DCO signed, author Duc Nguyen):
+  - migration `0200_2.17.0_schema.up.sql`
+  - `pkg/scan/policy/model` (validation, caps, encode/decode)
+  - `pkg/scan/policy/matcher.go` (SQL pushdown, untagged excluded, fail closed)
+  - DAO and manager
+- [x] `go test ./pkg/scan/policy/ ./pkg/scan/policy/model/` passes, `go vet` passes, and `golangci-lint` v2.14.0 reports 0 issues.
+- [ ] DAO DB tests (`pkg/scan/policy/dao`) have not run locally: there is no Postgres, because OrbStack is not running. They compile, and will run in CI or after the test DB is started.
+- [ ] Mockery mock for `Manager`: add with the Phase 3 controller, which consumes it.
+

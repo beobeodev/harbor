@@ -69,6 +69,7 @@ Get maintainers to accept a scan-policy design proposal in goharbor/community be
 ## Progress (2026-12-01)
 - [x] Steps 1-5: the proposal is written in `proposals/new/scan-policies.md`, with SVG mockups in `proposals/new/images/scan-policies/` and a Mermaid sequence diagram. Every factual claim was checked against harbor `main` @3cc8b5c16.
 - [x] Committed with DCO sign-off (`2ada8fd`) and pushed to fork branch `beobeodev/community:proposal/scan-policies`.
-- [ ] Step 6: open the PR against goharbor/community, comment on harbor#15652, and request a community-meeting agenda slot. **Waiting for user confirmation** (outward-facing).
-- [ ] Step 7: maintainer review loop. Phases 2-6 stay blocked until approval.
+- [x] Step 6: opened goharbor/community#303 and posted a review request mentioning @Vad1mo and @stonezdj. User decision: upstream artifacts do not reference harbor#15652 or the earlier attempt (#267/#22392). The proposal was amended and the #15652 comment dropped.
+- [ ] Community-meeting agenda slot (optional, if review stalls).
+- [ ] Step 7: maintainer review loop. User chose to implement in parallel (option B); code PRs open only after or alongside approval.
 
